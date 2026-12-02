@@ -10,14 +10,14 @@ df=pd.DataFrame(data)
 sns.barplot(data=data,x="days",y="nop",estimator="sum")
 plt.show()
 #
-# data=pd.read_csv("D:\\python  1\\seaborn\\text9.csv")
-# print(data)
-# # sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu") #palette(viridis,GnBu,spring)
-# # plt.show()
+data=pd.read_csv("D:\\python  1\\seaborn\\text9.csv")
+print(data)
+sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu") #palette(viridis,GnBu,spring)
+plt.show()
 #
-# # # order: change order in bar
-# sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu",order=["DIK","fqd","pkptan",'skp',"bakhr","lhr","multan","fsd","Jaranwala","bwp","kalkta"]) #palette(viridis,GnBu,spring)
-# plt.show()
+# # order: change order in bar
+sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu",order=["DIK","fqd","pkptan",'skp',"bakhr","lhr","multan","fsd","Jaranwala","bwp","kalkta"]) #palette(viridis,GnBu,spring)
+plt.show()
 #
 #
 # #  to remove error bar
