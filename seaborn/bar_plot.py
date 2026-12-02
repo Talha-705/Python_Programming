@@ -5,10 +5,10 @@ import pandas as pd
 data1=sns.load_dataset("tips")
 print(data1)
 #
-# data={"days":[1,2,3,4,5],"nop":[43,65,12,89,56]}
-# df=pd.DataFrame(data)
-# # sns.barplot(data=data,x="days",y="nop",estimator="sum")
-# # plt.show()
+data={"days":[1,2,3,4,5],"nop":[43,65,12,89,56]}
+df=pd.DataFrame(data)
+sns.barplot(data=data,x="days",y="nop",estimator="sum")
+plt.show()
 #
 # data=pd.read_csv("D:\\python  1\\seaborn\\text9.csv")
 # print(data)
