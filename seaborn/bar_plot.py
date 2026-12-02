@@ -20,8 +20,8 @@ sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu",order=["DIK"
 plt.show()
 #
 #
-# #  to remove error bar
-# sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu",order=["DIK","fqd","pkptan",'skp',"bakhr","lhr","multan","fsd","Jaranwala","bwp","kalkta"],errorbar=("ci",0)) #palette(viridis,GnBu,spring)
-# plt.show()
-#
+#  to remove error bar
+sns.barplot(data=data,x="City",y="cgpa",hue="Status",palette="GnBu",order=["DIK","fqd","pkptan",'skp',"bakhr","lhr","multan","fsd","Jaranwala","bwp","kalkta"],errorbar=("ci",0)) #palette(viridis,GnBu,spring)
+plt.show()
+
 #
